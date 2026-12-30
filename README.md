@@ -6,7 +6,7 @@ Computer Science student at GNDU, Amritsar, and aspiring software developer.
 
 ## Projects
 - [Mind Over Money](https://mindovermoney-seven.vercel.app): financial learning platform (team project)
-- [Project Vanni](https://vaanicommitcrew.vercel.app): content moderation concept
+- [Project Vaani](https://vaanicommitcrew.vercel.app): content moderation concept
 - [HireMock](https://commit-crew-phi.vercel.app/interview): AI technical interviewer (team project)
 - [PlanWise](https://planwise-tdpn.onrender.com): task, note and link planner
 
